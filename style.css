@@ -1,3 +1,4 @@
+@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css');
 
 /* cspell:disable-file */
 /* webkit printing magic: print all background colors */
@@ -795,5 +796,5 @@ blockquote.quote-large {
 }
 	
 
-@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')
+
 @media screen {body{margin:2em auto;padding:0 24px;max-width:948px;} .page-body{overflow-wrap:break-word;} table{max-width:100%;} .course-home{display:block;color:#65635e;font:14px system-ui,sans-serif;margin:0 0 24px;text-decoration:none;} .course-home:hover{text-decoration:underline;} } @media(max-width:600px){body{margin:1em auto;padding:0 16px;} .column-list{flex-wrap:wrap;gap:12px;} .column{min-width:100%;} .page-title{font-size:2rem;} } @media print{.course-home{display:none;}}
